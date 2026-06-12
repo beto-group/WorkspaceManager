@@ -16,8 +16,8 @@ repository:
   - https://github.com/beto-group/WorkspaceManager
 missing: []
 resources:
-  - _resources/images/workspace_manager.webp
-  - _resources/videos/workspacemanager.clip.webm
+  - assets/image/preview_1.webp
+  - assets/videos/preview.webm
 type: DatacoreComponent
 target: Datacore
 security:

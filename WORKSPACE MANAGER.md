@@ -1,12 +1,6 @@
----
-cssclasses:
-  - bfv-container
----
-
 ```datacorejsx
-const activeFile = dc.resolvePath("WORKSPACE MANAGER") || "_RESOURCES/DATACORE/_DONE/WORKSPACE MANAGER/WORKSPACE MANAGER.md";
-const folderPath = activeFile.substring(0, activeFile.lastIndexOf('/'));
-
+const currentFilePath = dc.useCurrentPath();
+const folderPath = currentFilePath ? currentFilePath.substring(0, currentFilePath.lastIndexOf('/')) : '_RESOURCES/DATACORE/_DONE/WorkspaceManager';
 const { View } = await dc.require(folderPath + "/src/index.jsx");
-return await View({ folderPath });
+return await View({ folderPath, dc });
 ```
